@@ -602,9 +602,9 @@ kredi_kamu_ozel,toplam,2026,8,2026-08-01,Özel Krediler,232401576.0,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,9,2026-09-01,Kamu Kredileri,25229467.0,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,9,2026-09-01,TOPLAM,261661649.0,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,9,2026-09-01,Özel Krediler,236432182.0,BİN TL,6065
-kredi_kamu_ozel,toplam,2026,10,2026-10-01,Kamu Kredileri,,BİN TL,6065
-kredi_kamu_ozel,toplam,2026,10,2026-10-01,TOPLAM,,BİN TL,6065
-kredi_kamu_ozel,toplam,2026,10,2026-10-01,Özel Krediler,,BİN TL,6065
+kredi_kamu_ozel,toplam,2026,10,2026-10-01,Kamu Kredileri,25885048.0,BİN TL,6065
+kredi_kamu_ozel,toplam,2026,10,2026-10-01,TOPLAM,267729104.0,BİN TL,6065
+kredi_kamu_ozel,toplam,2026,10,2026-10-01,Özel Krediler,241844056.0,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,11,2026-11-01,Kamu Kredileri,,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,11,2026-11-01,TOPLAM,,BİN TL,6065
 kredi_kamu_ozel,toplam,2026,11,2026-11-01,Özel Krediler,,BİN TL,6065
@@ -3626,21 +3626,21 @@ kredi_sektor,toplam,2026,9,2026-09-01,İhtisas Kredileri,630610.0,BİN TL,6061
 kredi_sektor,toplam,2026,9,2026-09-01,İskonto ve İştira Senetleri,9250629.0,BİN TL,6061
 kredi_sektor,toplam,2026,9,2026-09-01,İthalat Kredileri,0.0,BİN TL,6061
 kredi_sektor,toplam,2026,9,2026-09-01,İşletme Kredileri,183156651.0,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Diğer Krediler,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Diğer Yatırım Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Fon Kaynaklı Krediler,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Kredi Kartları,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Toplam Krediler (1+.......+14),,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,Tüketici Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İhracat Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İhtisas Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İskonto ve İştira Senetleri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İthalat Kredileri,,BİN TL,6061
-kredi_sektor,toplam,2026,10,2026-10-01,İşletme Kredileri,,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Diğer Krediler,3850829.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Diğer Yatırım Kredileri,3701.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Fon Kaynaklı Krediler,143120.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,0.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,0.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Kredi Kartları,15111270.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,0.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Toplam Krediler (1+.......+14),267729104.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,Tüketici Kredileri,51950395.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,0.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İhracat Kredileri,46897.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İhtisas Kredileri,566873.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İskonto ve İştira Senetleri,8974898.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İthalat Kredileri,0.0,BİN TL,6061
+kredi_sektor,toplam,2026,10,2026-10-01,İşletme Kredileri,187081121.0,BİN TL,6061
 kredi_sektor,toplam,2026,11,2026-11-01,Diğer Krediler,,BİN TL,6061
 kredi_sektor,toplam,2026,11,2026-11-01,Diğer Yatırım Kredileri,,BİN TL,6061
 kredi_sektor,toplam,2026,11,2026-11-01,Fon Kaynaklı Krediler,,BİN TL,6061
@@ -6686,21 +6686,21 @@ kredi_sektor,tp,2026,9,2026-09-01,İhtisas Kredileri,630610.0,BİN TL,6062
 kredi_sektor,tp,2026,9,2026-09-01,İskonto ve İştira Senetleri,3534518.0,BİN TL,6062
 kredi_sektor,tp,2026,9,2026-09-01,İthalat Kredileri,0.0,BİN TL,6062
 kredi_sektor,tp,2026,9,2026-09-01,İşletme Kredileri,23440545.0,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Diğer Krediler,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Diğer Yatırım Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Fon Kaynaklı Krediler,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Kredi Kartları,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Toplam Krediler (1+.......+14),,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,Tüketici Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İhracat Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İhtisas Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İskonto ve İştira Senetleri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İthalat Kredileri,,BİN TL,6062
-kredi_sektor,tp,2026,10,2026-10-01,İşletme Kredileri,,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Diğer Krediler,801202.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Diğer Yatırım Kredileri,3701.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Fon Kaynaklı Krediler,1958.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Kredi Kartları,14859765.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Toplam Krediler (1+.......+14),63514387.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,Tüketici Kredileri,20212668.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İhracat Kredileri,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İhtisas Kredileri,566873.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İskonto ve İştira Senetleri,3504939.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İthalat Kredileri,0.0,BİN TL,6062
+kredi_sektor,tp,2026,10,2026-10-01,İşletme Kredileri,23563281.0,BİN TL,6062
 kredi_sektor,tp,2026,11,2026-11-01,Diğer Krediler,,BİN TL,6062
 kredi_sektor,tp,2026,11,2026-11-01,Diğer Yatırım Kredileri,,BİN TL,6062
 kredi_sektor,tp,2026,11,2026-11-01,Fon Kaynaklı Krediler,,BİN TL,6062
@@ -9746,21 +9746,21 @@ kredi_sektor,yp,2026,9,2026-09-01,İhtisas Kredileri,0.0,BİN TL,6063
 kredi_sektor,yp,2026,9,2026-09-01,İskonto ve İştira Senetleri,5716111.0,BİN TL,6063
 kredi_sektor,yp,2026,9,2026-09-01,İthalat Kredileri,0.0,BİN TL,6063
 kredi_sektor,yp,2026,9,2026-09-01,İşletme Kredileri,159716106.0,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Diğer Krediler,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Diğer Yatırım Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Fon Kaynaklı Krediler,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Kredi Kartları,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Toplam Krediler (1+.......+14),,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,Tüketici Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İhracat Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İhtisas Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İskonto ve İştira Senetleri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İthalat Kredileri,,BİN TL,6063
-kredi_sektor,yp,2026,10,2026-10-01,İşletme Kredileri,,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Diğer Krediler,3049627.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Diğer Yatırım Kredileri,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Fon Kaynaklı Krediler,141162.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,KKTC Merkez Bankası Aracılığıyle Kul. Krd.,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,KKTC Merkez Bankası Kaynaklı Krediler,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Kredi Kartları,251505.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Müşteri Adına Menkul Değer Alım Kredileri,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Toplam Krediler (1+.......+14),204214717.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,Tüketici Kredileri,31737727.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İhracat Garantili Yatırım Kredileri,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İhracat Kredileri,46897.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İhtisas Kredileri,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İskonto ve İştira Senetleri,5469959.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İthalat Kredileri,0.0,BİN TL,6063
+kredi_sektor,yp,2026,10,2026-10-01,İşletme Kredileri,163517840.0,BİN TL,6063
 kredi_sektor,yp,2026,11,2026-11-01,Diğer Krediler,,BİN TL,6063
 kredi_sektor,yp,2026,11,2026-11-01,Diğer Yatırım Kredileri,,BİN TL,6063
 kredi_sektor,yp,2026,11,2026-11-01,Fon Kaynaklı Krediler,,BİN TL,6063
@@ -10394,9 +10394,9 @@ kredi_vade,toplam,2026,8,2026-08-01,TOPLAM,256381767.0,BİN TL,6064
 kredi_vade,toplam,2026,9,2026-09-01,Kısa Vadeli,90110141.0,BİN TL,6064
 kredi_vade,toplam,2026,9,2026-09-01,Orta Ve Uzun Vadeli,171551508.0,BİN TL,6064
 kredi_vade,toplam,2026,9,2026-09-01,TOPLAM,261661649.0,BİN TL,6064
-kredi_vade,toplam,2026,10,2026-10-01,Kısa Vadeli,,BİN TL,6064
-kredi_vade,toplam,2026,10,2026-10-01,Orta Ve Uzun Vadeli,,BİN TL,6064
-kredi_vade,toplam,2026,10,2026-10-01,TOPLAM,,BİN TL,6064
+kredi_vade,toplam,2026,10,2026-10-01,Kısa Vadeli,91274756.0,BİN TL,6064
+kredi_vade,toplam,2026,10,2026-10-01,Orta Ve Uzun Vadeli,176454348.0,BİN TL,6064
+kredi_vade,toplam,2026,10,2026-10-01,TOPLAM,267729104.0,BİN TL,6064
 kredi_vade,toplam,2026,11,2026-11-01,Kısa Vadeli,,BİN TL,6064
 kredi_vade,toplam,2026,11,2026-11-01,Orta Ve Uzun Vadeli,,BİN TL,6064
 kredi_vade,toplam,2026,11,2026-11-01,TOPLAM,,BİN TL,6064
@@ -11728,17 +11728,17 @@ mevduat_tur,toplam,2026,4,2026-04-01,TOPLAM,403892268.0,BİN TL,6058
 mevduat_tur,toplam,2026,4,2026-04-01,Tasarruf,269561536.0,BİN TL,6058
 mevduat_tur,toplam,2026,4,2026-04-01,Ticari,83411886.0,BİN TL,6058
 mevduat_tur,toplam,2026,5,2026-05-01,Bankalara Borçlar,35455064.0,BİN TL,6058
-mevduat_tur,toplam,2026,5,2026-05-01,Diğer Mevduat,20452615.0,BİN TL,6058
-mevduat_tur,toplam,2026,5,2026-05-01,GENEL TOPLAM,451202596.0,BİN TL,6058
+mevduat_tur,toplam,2026,5,2026-05-01,Diğer Mevduat,20452782.0,BİN TL,6058
+mevduat_tur,toplam,2026,5,2026-05-01,GENEL TOPLAM,451202763.0,BİN TL,6058
 mevduat_tur,toplam,2026,5,2026-05-01,Resmi,32232293.0,BİN TL,6058
-mevduat_tur,toplam,2026,5,2026-05-01,TOPLAM,415747532.0,BİN TL,6058
+mevduat_tur,toplam,2026,5,2026-05-01,TOPLAM,415747699.0,BİN TL,6058
 mevduat_tur,toplam,2026,5,2026-05-01,Tasarruf,273911494.0,BİN TL,6058
 mevduat_tur,toplam,2026,5,2026-05-01,Ticari,89151130.0,BİN TL,6058
 mevduat_tur,toplam,2026,6,2026-06-01,Bankalara Borçlar,36765740.0,BİN TL,6058
-mevduat_tur,toplam,2026,6,2026-06-01,Diğer Mevduat,20926563.0,BİN TL,6058
-mevduat_tur,toplam,2026,6,2026-06-01,GENEL TOPLAM,461447136.0,BİN TL,6058
+mevduat_tur,toplam,2026,6,2026-06-01,Diğer Mevduat,20927749.0,BİN TL,6058
+mevduat_tur,toplam,2026,6,2026-06-01,GENEL TOPLAM,461448322.0,BİN TL,6058
 mevduat_tur,toplam,2026,6,2026-06-01,Resmi,35165396.0,BİN TL,6058
-mevduat_tur,toplam,2026,6,2026-06-01,TOPLAM,424681396.0,BİN TL,6058
+mevduat_tur,toplam,2026,6,2026-06-01,TOPLAM,424682582.0,BİN TL,6058
 mevduat_tur,toplam,2026,6,2026-06-01,Tasarruf,275608996.0,BİN TL,6058
 mevduat_tur,toplam,2026,6,2026-06-01,Ticari,92980441.0,BİN TL,6058
 mevduat_tur,toplam,2026,7,2026-07-01,Bankalara Borçlar,40919738.0,BİN TL,6058
@@ -11756,19 +11756,19 @@ mevduat_tur,toplam,2026,8,2026-08-01,TOPLAM,451295328.0,BİN TL,6058
 mevduat_tur,toplam,2026,8,2026-08-01,Tasarruf,294388208.0,BİN TL,6058
 mevduat_tur,toplam,2026,8,2026-08-01,Ticari,94432236.0,BİN TL,6058
 mevduat_tur,toplam,2026,9,2026-09-01,Bankalara Borçlar,38284049.0,BİN TL,6058
-mevduat_tur,toplam,2026,9,2026-09-01,Diğer Mevduat,26056588.0,BİN TL,6058
-mevduat_tur,toplam,2026,9,2026-09-01,GENEL TOPLAM,498180513.0,BİN TL,6058
+mevduat_tur,toplam,2026,9,2026-09-01,Diğer Mevduat,26056753.0,BİN TL,6058
+mevduat_tur,toplam,2026,9,2026-09-01,GENEL TOPLAM,498180678.0,BİN TL,6058
 mevduat_tur,toplam,2026,9,2026-09-01,Resmi,39953455.0,BİN TL,6058
-mevduat_tur,toplam,2026,9,2026-09-01,TOPLAM,459896464.0,BİN TL,6058
+mevduat_tur,toplam,2026,9,2026-09-01,TOPLAM,459896629.0,BİN TL,6058
 mevduat_tur,toplam,2026,9,2026-09-01,Tasarruf,295099268.0,BİN TL,6058
 mevduat_tur,toplam,2026,9,2026-09-01,Ticari,98787153.0,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,Bankalara Borçlar,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,Diğer Mevduat,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,GENEL TOPLAM,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,Resmi,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,TOPLAM,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,Tasarruf,,BİN TL,6058
-mevduat_tur,toplam,2026,10,2026-10-01,Ticari,,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,Bankalara Borçlar,40783745.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,Diğer Mevduat,27167427.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,GENEL TOPLAM,513756871.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,Resmi,40792297.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,TOPLAM,472973126.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,Tasarruf,302340703.0,BİN TL,6058
+mevduat_tur,toplam,2026,10,2026-10-01,Ticari,102672699.0,BİN TL,6058
 mevduat_tur,toplam,2026,11,2026-11-01,Bankalara Borçlar,,BİN TL,6058
 mevduat_tur,toplam,2026,11,2026-11-01,Diğer Mevduat,,BİN TL,6058
 mevduat_tur,toplam,2026,11,2026-11-01,GENEL TOPLAM,,BİN TL,6058
@@ -13142,13 +13142,13 @@ mevduat_tur,tp,2026,9,2026-09-01,Resmi,28706611.0,BİN TL,6068
 mevduat_tur,tp,2026,9,2026-09-01,TOPLAM,152129323.0,BİN TL,6068
 mevduat_tur,tp,2026,9,2026-09-01,Tasarruf,70629017.0,BİN TL,6068
 mevduat_tur,tp,2026,9,2026-09-01,Ticari,33069238.0,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,Bankalara Borçlar,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,Diğer Mevduat,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,GENEL TOPLAM,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,Resmi,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,TOPLAM,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,Tasarruf,,BİN TL,6068
-mevduat_tur,tp,2026,10,2026-10-01,Ticari,,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,Bankalara Borçlar,11444812.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,Diğer Mevduat,20985958.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,GENEL TOPLAM,170836472.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,Resmi,29542558.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,TOPLAM,159391660.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,Tasarruf,72925529.0,BİN TL,6068
+mevduat_tur,tp,2026,10,2026-10-01,Ticari,35937615.0,BİN TL,6068
 mevduat_tur,tp,2026,11,2026-11-01,Bankalara Borçlar,,BİN TL,6068
 mevduat_tur,tp,2026,11,2026-11-01,Diğer Mevduat,,BİN TL,6068
 mevduat_tur,tp,2026,11,2026-11-01,GENEL TOPLAM,,BİN TL,6068
@@ -14488,17 +14488,17 @@ mevduat_tur,yp,2026,4,2026-04-01,TOPLAM,281042561.0,BİN TL,6060
 mevduat_tur,yp,2026,4,2026-04-01,Tasarruf,207668424.0,BİN TL,6060
 mevduat_tur,yp,2026,4,2026-04-01,Ticari,58109510.0,BİN TL,6060
 mevduat_tur,yp,2026,5,2026-05-01,Bankalara Borçlar,20299211.0,BİN TL,6060
-mevduat_tur,yp,2026,5,2026-05-01,Diğer Mevduat,6343908.0,BİN TL,6060
-mevduat_tur,yp,2026,5,2026-05-01,GENEL TOPLAM,307275266.0,BİN TL,6060
+mevduat_tur,yp,2026,5,2026-05-01,Diğer Mevduat,6344075.0,BİN TL,6060
+mevduat_tur,yp,2026,5,2026-05-01,GENEL TOPLAM,307275433.0,BİN TL,6060
 mevduat_tur,yp,2026,5,2026-05-01,Resmi,9346382.0,BİN TL,6060
-mevduat_tur,yp,2026,5,2026-05-01,TOPLAM,286976055.0,BİN TL,6060
+mevduat_tur,yp,2026,5,2026-05-01,TOPLAM,286976222.0,BİN TL,6060
 mevduat_tur,yp,2026,5,2026-05-01,Tasarruf,211323945.0,BİN TL,6060
 mevduat_tur,yp,2026,5,2026-05-01,Ticari,59961820.0,BİN TL,6060
 mevduat_tur,yp,2026,6,2026-06-01,Bankalara Borçlar,23090753.0,BİN TL,6060
-mevduat_tur,yp,2026,6,2026-06-01,Diğer Mevduat,6109087.0,BİN TL,6060
-mevduat_tur,yp,2026,6,2026-06-01,GENEL TOPLAM,312982818.0,BİN TL,6060
+mevduat_tur,yp,2026,6,2026-06-01,Diğer Mevduat,6110273.0,BİN TL,6060
+mevduat_tur,yp,2026,6,2026-06-01,GENEL TOPLAM,312984004.0,BİN TL,6060
 mevduat_tur,yp,2026,6,2026-06-01,Resmi,9645075.0,BİN TL,6060
-mevduat_tur,yp,2026,6,2026-06-01,TOPLAM,289892065.0,BİN TL,6060
+mevduat_tur,yp,2026,6,2026-06-01,TOPLAM,289893251.0,BİN TL,6060
 mevduat_tur,yp,2026,6,2026-06-01,Tasarruf,211263413.0,BİN TL,6060
 mevduat_tur,yp,2026,6,2026-06-01,Ticari,62874490.0,BİN TL,6060
 mevduat_tur,yp,2026,7,2026-07-01,Bankalara Borçlar,26001162.0,BİN TL,6060
@@ -14522,13 +14522,13 @@ mevduat_tur,yp,2026,9,2026-09-01,Resmi,11246844.0,BİN TL,6060
 mevduat_tur,yp,2026,9,2026-09-01,TOPLAM,307767306.0,BİN TL,6060
 mevduat_tur,yp,2026,9,2026-09-01,Tasarruf,224470251.0,BİN TL,6060
 mevduat_tur,yp,2026,9,2026-09-01,Ticari,65717915.0,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,Bankalara Borçlar,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,Diğer Mevduat,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,GENEL TOPLAM,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,Resmi,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,TOPLAM,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,Tasarruf,,BİN TL,6060
-mevduat_tur,yp,2026,10,2026-10-01,Ticari,,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,Bankalara Borçlar,29338933.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,Diğer Mevduat,6181469.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,GENEL TOPLAM,342920399.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,Resmi,11249739.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,TOPLAM,313581466.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,Tasarruf,229415174.0,BİN TL,6060
+mevduat_tur,yp,2026,10,2026-10-01,Ticari,66735084.0,BİN TL,6060
 mevduat_tur,yp,2026,11,2026-11-01,Bankalara Borçlar,,BİN TL,6060
 mevduat_tur,yp,2026,11,2026-11-01,Diğer Mevduat,,BİN TL,6060
 mevduat_tur,yp,2026,11,2026-11-01,GENEL TOPLAM,,BİN TL,6060
@@ -15749,12 +15749,12 @@ mevduat_vade,toplam,2026,9,2026-09-01,3 Ay Vadeli,101562881.0,BİN TL,6055
 mevduat_vade,toplam,2026,9,2026-09-01,6 Ay Vadeli,12926911.0,BİN TL,6055
 mevduat_vade,toplam,2026,9,2026-09-01,TOPLAM,459896629.0,BİN TL,6055
 mevduat_vade,toplam,2026,9,2026-09-01,Vadesiz,121405946.0,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,1 Ay Vadeli,,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,1 Yıl Vadeli,,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,3 Ay Vadeli,,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,6 Ay Vadeli,,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,TOPLAM,,BİN TL,6055
-mevduat_vade,toplam,2026,10,2026-10-01,Vadesiz,,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,1 Ay Vadeli,202888174.0,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,1 Yıl Vadeli,27772380.0,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,3 Ay Vadeli,103800246.0,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,6 Ay Vadeli,13178455.0,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,TOPLAM,472973126.0,BİN TL,6055
+mevduat_vade,toplam,2026,10,2026-10-01,Vadesiz,125333871.0,BİN TL,6055
 mevduat_vade,toplam,2026,11,2026-11-01,1 Ay Vadeli,,BİN TL,6055
 mevduat_vade,toplam,2026,11,2026-11-01,1 Yıl Vadeli,,BİN TL,6055
 mevduat_vade,toplam,2026,11,2026-11-01,3 Ay Vadeli,,BİN TL,6055
@@ -16973,12 +16973,12 @@ mevduat_vade,tp,2026,9,2026-09-01,3 Ay Vadeli,48708676.0,BİN TL,6056
 mevduat_vade,tp,2026,9,2026-09-01,6 Ay Vadeli,4008220.0,BİN TL,6056
 mevduat_vade,tp,2026,9,2026-09-01,TOPLAM,152129323.0,BİN TL,6056
 mevduat_vade,tp,2026,9,2026-09-01,Vadesiz,29005664.0,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,1 Ay Vadeli,,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,1 Yıl Vadeli,,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,3 Ay Vadeli,,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,6 Ay Vadeli,,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,TOPLAM,,BİN TL,6056
-mevduat_vade,tp,2026,10,2026-10-01,Vadesiz,,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,1 Ay Vadeli,73824408.0,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,1 Yıl Vadeli,302920.0,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,3 Ay Vadeli,50264988.0,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,6 Ay Vadeli,4305571.0,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,TOPLAM,159391660.0,BİN TL,6056
+mevduat_vade,tp,2026,10,2026-10-01,Vadesiz,30693773.0,BİN TL,6056
 mevduat_vade,tp,2026,11,2026-11-01,1 Ay Vadeli,,BİN TL,6056
 mevduat_vade,tp,2026,11,2026-11-01,1 Yıl Vadeli,,BİN TL,6056
 mevduat_vade,tp,2026,11,2026-11-01,3 Ay Vadeli,,BİN TL,6056
@@ -18197,12 +18197,12 @@ mevduat_vade,yp,2026,9,2026-09-01,3 Ay Vadeli,52854205.0,BİN TL,6057
 mevduat_vade,yp,2026,9,2026-09-01,6 Ay Vadeli,8918691.0,BİN TL,6057
 mevduat_vade,yp,2026,9,2026-09-01,TOPLAM,307767306.0,BİN TL,6057
 mevduat_vade,yp,2026,9,2026-09-01,Vadesiz,92400282.0,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,1 Ay Vadeli,,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,1 Yıl Vadeli,,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,3 Ay Vadeli,,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,6 Ay Vadeli,,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,TOPLAM,,BİN TL,6057
-mevduat_vade,yp,2026,10,2026-10-01,Vadesiz,,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,1 Ay Vadeli,129063766.0,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,1 Yıl Vadeli,27469460.0,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,3 Ay Vadeli,53535258.0,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,6 Ay Vadeli,8872884.0,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,TOPLAM,313581466.0,BİN TL,6057
+mevduat_vade,yp,2026,10,2026-10-01,Vadesiz,94640098.0,BİN TL,6057
 mevduat_vade,yp,2026,11,2026-11-01,1 Ay Vadeli,,BİN TL,6057
 mevduat_vade,yp,2026,11,2026-11-01,1 Yıl Vadeli,,BİN TL,6057
 mevduat_vade,yp,2026,11,2026-11-01,3 Ay Vadeli,,BİN TL,6057
